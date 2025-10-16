@@ -1,0 +1,11 @@
+#a{
+    text-transform: capitalize;
+}
+
+#b{
+    text-transform: uppercase;
+}
+
+#c{
+    text-transform: lowercase;
+}
